@@ -1,7 +1,7 @@
 7a
 
 from scapy.all import *
-packet=IP(dst:"8.8.8.8") /ICMP()
+packet=IP(dst="8.8.8.8") /ICMP()
 send(packet)
 
 7c
